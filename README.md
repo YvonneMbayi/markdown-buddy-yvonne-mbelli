@@ -44,6 +44,8 @@ markdown-buddy-yvonne-mbelli/
 ├── Reflection.md
 ├── student_performance.R
 └── student_performance.Rmd
+```
+
 ## Example Code
 
 The script creates a data frame containing five students, their subjects and their Mathematics scores. It then displays the table.
