@@ -38,12 +38,12 @@ No additional R packages are required.
 ## Project Structure
 
 ```text
-markdown-buddy/
-├── Project.Rproj
+markdown-buddy-yvonne-mbelli/
+├── Appendix.md
+├── README.md
+├── Reflection.md
 ├── student_performance.R
-└── README.md
-```
-
+└── student_performance.Rmd
 ## Example Code
 
 The script creates a data frame containing five students, their subjects and their Mathematics scores. It then displays the table.
